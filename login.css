@@ -1,0 +1,111 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+Body{
+  background-color: whitesmoke;
+  display: flex;
+  justify-content: center;
+  padding: 5em;
+  overflow: hidden;
+}
+
+.main{
+  display: grid;
+  grid-template-columns: 1fr;
+  place-content: center;
+  background-color: whitesmoke;
+  text-align: center;
+}
+
+.logo{
+  width: 10vw;
+  border-radius: .5em;
+  display: block;
+  margin-left: 5em;
+}
+
+.login-btn{
+  background-color: white;
+  font-weight: bold;
+  font-family: noto sans;
+  margin-top: 2em;
+  display: flex;
+  gap: .4em;
+  align-items: center;
+  padding-top: .6em;
+  padding-bottom: .6em;
+  padding-right: 4em;
+  padding-left: 4em;
+  border-radius: 3em;
+  border: 0.4px solid grey;
+  margin-bottom: .7em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-btn:active{
+  background-color: whitesmoke;
+}
+
+.apple{
+  width: 3vw;
+}
+
+.google{
+  width: 1.9vw;
+}
+
+b{
+  display: block;
+  font-family: noto sans;
+  margin-right: 1em;
+}
+
+input{
+  padding: .6em;
+  width: 21vw;
+  border-radius: .3em;
+  border: .5px solid grey;
+  margin-top: .7em;
+}
+
+input::placeholder{
+  font-weight: bold;
+  font-family: noto sans;
+}
+
+.Next{
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  font-family: noto sans;
+  display: block;
+  margin-top: 1em;
+  padding-left: 8em;
+  padding-right: 8em;
+  padding-top: .6em;
+  padding-bottom: .6em;
+  border: none;
+  border-radius: 3em;
+}
+
+
+.forgot-btn{
+  margin-top: 1em;
+  padding-left: 5em;
+  padding-right: 5em;
+  padding-top: .8em;
+  padding-bottom: .8em;
+  border-radius: 3em;
+  border: .7px solid black;
+  font-weight: bold;
+  font-family: noto sans;
+}
+
+.signup{
+  margin-top: 3em;
+  font-weight: bold;
+  font-family: noto sans;
+}
