@@ -3,28 +3,29 @@
   padding: 0;
 }
 
+ul{
+  gap: 1.5em;
+  display: flex;
+  list-style-type: none;
+}
 
 .dashboard{
-  background-color: whitesmoke;
+  display: flex;
+  padding: 2em;
   border-radius: .4em;
-  display: flex;
-  gap: 6em;
   align-items: center;
-  padding: 1.6em;
-  /* justify-content: space-between; */
+  justify-content: space-between;
+  background-color: whitesmoke;
 }
 
-.dashboard div ol{
-  display: flex;
-  gap: 3em;
+.dashboard img{
+  width: 14vw;
+  border-radius: .4em;
 }
 
-.logo{
-  width: 10vw;
-  border-radius: .5em;
-}
 
-.searchbar{
+
+.dashboard input{
   background-color: whitesmoke;
   display: inline-block;
   border: none;
@@ -36,174 +37,167 @@
   box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9);
 }
 
-.searchbar:hover{
-  cursor: text;
-}
-
-.SIGN{
-  background-color: white;
+.dashboard button{
   border: none;
-  border-radius: .4em;
-  padding: .7em;
-  font-weight: bold;
-  margin-right: .4em;
-  cursor: pointer;
-  transition: background-color 0.4s, border 0.4s;
-}
-
-.SIGN:hover{
-  background-color: whitesmoke;
-  transition: background-color 0.4s, border 0.4s;
-}
-
-.SIGN:active{
-  border: 1PX solid black;
-  background-color: white;
-}
-
-.LOG{
+  padding: 1em;
   display: flex;
-  align-items: center;
-  background-color: white;
-  font-weight: bold;
-  font-family: noto sans;
-  border: none;
   border-radius: .4em;
-  padding: .7em;
-  font-weight: bold;
-  margin-right: .4em;
+  align-items: center;
+  background-color: whitesmoke;
   cursor: pointer;
   transition: background-color 0.4s, border 0.4s;
 }
 
-.LOG:hover{
-  background-color: whitesmoke;
+.dashboard button:hover{
+  background-color: white;
   transition: background-color 0.4s, border 0.4s;
 }
 
-.LOG:active{
+.dashboard button:active{
   border: 1PX solid black;
   background-color: white;
 }
 
-.main{
+.dashboard button img{
+  width: 2vw;
+}
+
+.body{
+  gap: 2em;
   padding: 2em;
-}
-
-.profile{
-  width: 2em;
-  padding: .2em;
-  border-radius: 50%;
-  background-color: whitesmoke;
-}
-
-.profile2{
-  width: 2em;
-}
-
-.cl-info{
   display: flex;
-  gap: .4em;
+  flex-direction: column;
+}
+
+.name{
+  gap: .6em;
+  display: flex;
   align-items: center;
 }
 
-.usflag{
-  width: 1em;
+.name img{
+  width: 3vw;
 }
 
 .balance{
-  margin-top: .8em;
-  padding: 3em;
+  gap: .4em;
+  padding: 6em;
+  display: flex;
+  border-radius: 2em;
+  align-items: center;
+  flex-direction: column;
+  background-color: whitesmoke;
+}
+
+.balance p{
+  font-size: 2.4em;
   font-weight: bold;
+  font-family: noto sans;
+}
+
+
+.activities{
+  padding: 2em;
+  border-radius: 2em;
+  background-color: whitesmoke;
+}
+
+.grid-container{
+  gap: 1em;
+  display: grid;
+  place-items: center;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-container div{
+  gap: .2em;
+  display: flex;
+  max-width: 5.7vw;
+  min-width: 5.7vw;
+  text-align: center;
+  border-radius: .4em;
+  align-items: center;
+  flex-direction: column;
+  /* border: 1px solid black; */
+  cursor: pointer;
+  transition: background-color 0.4s, border 0.4s;
+}
+
+.grid-container div:hover{
+  background-color: white;
+  transition: background-color 0.4s, border 0.4s; 
+}
+
+.grid-container div:active{
+  border: 1PX solid black;
+  background-color: white;
+}
+
+.transaction{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.transaction p,
+.transaction b{
   font-size: 2em;
-  text-align: center;
-  font-family: noto sans;
-  border-radius: 1em;
-  background-color: whitesmoke;
 }
 
-.shortcut{
-  margin-top: 1em;
-  padding: 2em;
-  border-radius: 1em;
-  font-family: noto sans;
-  background-color: whitesmoke;
-}
-
-.shortcut-btn{
-  border: none;
-  border-radius: .8em;
-  padding: .6em;
-  background-color: white;
-  margin-right: 1.7em;
-  cursor: pointer; 
-  margin-top: 1em;
-}
-
-.history{
+.features{
+  gap: 2em;
   display: flex;
-  align-items: center;
-  font-family: noto sans;
-  /* justify-content: space-between; */
-  margin-top: 2em;
+  flex-direction: column;
 }
 
-.history h1{
-  width: 34em;
+.features p{
+  font-size: 2em;
+  font-weight: bold;
 }
 
-.more{
-  display: flex;
-  align-items: center;
-  padding: .5em;
-  border-radius: .5em;
-  border: .4px solid grey;
-  background-color: whitesmoke;
-}
-
-.investment{
-  margin-top: 3em;
-  font-family: noto sans;
-}
-
-.inv-main{
-  background-color: whitesmoke;
-  margin-top: 0;
-  border-radius: 1em;
-  padding: 2em;
-}
-
-.inv-pic{
-  object-fit: cover;
+.features img{
   width: 100%;
-  height: 50vh;
+  height: 60vh;
+  object-fit: cover;
   border-radius: 1em;
-  margin-top: 1em;
-  margin-bottom: 0;
 }
 
-.inv-main p{
-  margin-top: 1em;
-  font-weight: bold;
-  font-family: noto sans;
-  font-size: 1.5em;
+.features-details{
+  gap: .8em;
+  display: flex;
+  border-radius: 1em;
+  /* align-items: center; */
+  flex-direction: column;
+  background-color: whitesmoke;
 }
 
-.start{
+.desc{
+  gap: 1em;
+  display: flex;
+  padding: 1.5em;
+  flex-direction: column;
+}
+
+.desc button{
+  height: 5vh;
+  border-radius: .4em;
+  /* border: 1px solid black; */
+  background-color: whitesmoke;
+  cursor: pointer;
+  transition: background-color 0.4s, border 0.4s;
+}
+
+.desc button:hover{
   background-color: white;
-  margin-top: 1em;
-  font-family: noto sans;
-  font-weight: bold;
-  text-align: center;
-  padding-left: 40em;
-  padding-right: 40em;
-  padding-bottom: .7em;
-  padding-top: .6em;
-  border: .5px solid gray;
-  border-radius: .7em;
+  transition: background-color 0.4s, border 0.4s; 
 }
 
-.footer{
+.desc button:active{
+  border: 1PX solid black;
+  background-color: white;
+}
+
+footer{
   background-color: wheat;
   padding: 2em;
 }
@@ -250,4 +244,272 @@
   font-weight: bold;
   color: grey;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+@media screen and (max-width: 1000px) {
+
+ .dashboard img{
+    width: 10vw;
+    border-radius: .4em;
+  }
+
+  .dashboard input{
+    width: 15vw;
+  }
+  
+  ul{
+    gap: .8em;
+  }
+
+  .alt{
+    display: none;
+  }
+}
+
+
+@media screen and (max-width: 800px) {
+  ul{
+    font-size: .9em;
+    gap: .7em;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  
+  .dashboard input{
+    display: none;
+  }
+
+  .transaction p,
+  .transaction b{
+    font-size: 1.3em;
+  }
+
+  .desc p{
+    font-size: 1.4em;
+  }
+
+}
+
+@media screen and (max-width: 635px) {
+  
+
+  .balance p{
+    font-size: 2em;
+    font-weight: bold;
+    font-family: noto sans;
+  }
+}
+
+@media screen and (max-width: 572px) {
+
+  ul{
+    font-size: .7em;
+  }
+
+  .balance p{
+    font-size: 1.5em;
+    font-weight: bold;
+    font-family: noto sans;
+  }
+
+  .transaction p,
+  .transaction b{
+    font-size: 1.3em;
+  }
+
+  .desc p{
+    font-size: 1.1em;
+  }
+}
+
+@media screen and (max-width: 494px) {
+
+    ul{
+    display: none;
+  }
+
+  .dashboard input{
+    display: inline-block;
+    width: 36vw;
+  }
+
+  .dashboard img{
+    width: 9vw;
+  }
+
+  .dashboard button{
+    display: none;
+  }
+
+  .alt{
+    padding: .4em;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.4s, border 0.4s;
+  }
+
+  .alt:hover{
+    background-color: whitesmoke;
+    transition: background-color 0.4s, border 0.4s; 
+  }
+
+  .alt:active{
+    border: 1PX solid black;
+    background-color: white;
+  }
+
+  .balance{
+    padding: 4em;
+  }
+
+  .balance p{
+    font-size: 1em;
+    font-weight: bold;
+    font-family: noto sans;
+  }
+
+  .jjk b{
+    font-size: .7em;
+  }
+
+  .grid-container{
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .transaction p,
+  .transaction b{
+    font-size: 1em;
+  }
+
+  .desc p{
+    font-size: 1em;
+  }
+
+  .useful h2{
+    font-size: 1em;
+  }
+
+  .useful p{
+    font-family: .8em;
+  }
+
+  .features img{
+    height: 30vh;
+  }
+  
+}
+
+@media screen and (max-width: 385px) {
+
+  ul{
+    display: none;
+  }
+
+  .dashboard input{
+    display: inline-block;
+    width: 36vw;
+  }
+
+  .dashboard img{
+    width: 9vw;
+  }
+
+  .dashboard button{
+    display: none;
+  }
+
+  .alt{
+    padding: .4em;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.4s, border 0.4s;
+  }
+
+  .alt:hover{
+    background-color: whitesmoke;
+    transition: background-color 0.4s, border 0.4s; 
+  }
+
+  .alt:active{
+    border: 1PX solid black;
+    background-color: white;
+  }
+
+  .name p{
+    font-size: .8em;
+  }
+
+  .balance{
+    padding: 4em;
+  }
+
+  .balance p{
+    font-size: .8em;
+    font-weight: bold;
+    font-family: noto sans;
+  }
+
+  .dashboard button b{
+    font-size: .7em;
+  }
+
+  .grid-container{
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-container div img{
+    width: 5vw;
+  }
+
+  .grid-container div p{
+    font-size: .8em;
+  }
+
+  .transaction p,
+  .transaction b{
+    font-size: 1em;
+  }
+
+  .desc p{
+    font-size: .8em;
+  }
+
+  .useful h2{
+    font-size: .8em;
+  }
+
+  .useful p{
+    font-family: .2em;
+  }
+  
+  .features img{
+    height: 40vh;
+  }
+
+  .Contact{
+    font-size: .7em;
+    display: flex;
+    align-items: center;
+    gap: .7em;
+    font-family: noto sans;
+  }
+
+  .follow-icons{
+    width: 4vw;
+    margin-right: .3em;
+  }
+
+  .footer-logo{
+    width: 20vw;
+    border-radius: .5em;
+  }
+
+  .Contact{
+    display: flex;
+    align-items: center;
+    gap: .7em;
+    font-family: noto sans;
+  }
 }
